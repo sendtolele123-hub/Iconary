@@ -58,6 +58,13 @@
       "tags": ["lora", "low-rank-adaptation", "matrices", "fine-tuning", "peft"],
       "description": "A Low-Rank Adaptation (LoRA) icon visually representing matrix decomposition.",
       "author": "Iconary Team"
+    },
+    {
+      "name": "context-window",
+      "category": "ai",
+      "tags": ["context", "tokens", "llm", "input", "sequence"],
+      "description": "A context window is the maximum span of tokens a model can use at once. The brackets enclose the tokens currently in view.",
+      "author": "sendtolele123-hub"
     }
   ]
 }
